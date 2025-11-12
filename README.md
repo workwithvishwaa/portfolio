@@ -1,22 +1,42 @@
-# Personal Portfolio – Vishwa Patel
+# Vishwa Patel – Personal Portfolio
 
-This is my personal portfolio website created using **HTML, CSS, and JavaScript**.
+This is my personal portfolio website created to showcase my **skills, projects, and interests** in both **Web Design, UI/UX**, and **Digital Marketing**.
 
-It showcases my **skills, projects, and experience** as a frontend developer, web designer, and UI/UX enthusiast.
+I am a **final-year B.Tech IT student** passionate about designing clean, responsive, and user-friendly websites. Along with my technical interest in frontend development, I also enjoy the creative side of **social media content, branding, and digital marketing**.
 
-## 🚀 Features
-- Responsive design (works on all devices)
-- Simple and clean UI
-- About, Skills, Projects, and Contact sections
-- Smooth layout and typography
+---
+
+## 🎯 About This Portfolio
+This portfolio represents my journey as a student exploring both **technical design and creative strategy**.  
+It includes sections about me, my skills, projects, and how to connect with me.
+
+---
+
+## 💡 Key Highlights
+- Responsive and modern design  
+- Combines web development and design principles  
+- Showcases projects related to both **tech** and **creative** fields  
+- Simple and easy-to-navigate layout  
+
+---
 
 ## 🛠️ Built With
-- HTML5  
-- CSS3  
-- JavaScript  
-- Figma (for UI design planning)
+- **HTML5**  
+- **CSS3**  
+- **JavaScript**  
+- **Figma** and **Canva** for UI/UX design and content planning  
+
+---
+
+## 🚀 My Interests
+- Web Design and Frontend Development  
+- UI/UX Design and User Experience Flow  
+- Social Media and Digital Marketing  
+- Creative Content and Visual Branding  
+
+---
 
 ## 📬 Contact
-If you'd like to connect or collaborate, reach out at:  
-📧 yourname@gmail.com  
-🔗 [LinkedIn Profile](https://linkedin.com/in/your-link)
+If you'd like to connect, collaborate, or explore my work:  
+📧 Email: yourname@gmail.com  
+🔗 LinkedIn: [linkedin.com/in/your-link](https://linkedin.com/in/your-link)
